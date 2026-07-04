@@ -35,7 +35,7 @@ typedef struct _TspProvider           TspProvider;
 #define TSP_IS_PROVIDER_CLASS(klass)  (G_TYPE_CHECK_CLASS_TYPE ((klass), TSP_TYPE_PROVIDER))
 #define TSP_PROVIDER_GET_CLASS(obj)   (G_TYPE_INSTANCE_GET_CLASS ((obj), TSP_TYPE_PROVIDER, TspProviderClass))
 
-GType tsp_provider_get_type           (void) G_GNUC_CONST G_GNUC_INTERNAL;
+GType tsp_provider_get_type           (void) G_GNUC_INTERNAL;
 void  tsp_provider_register_type      (ThunarxProviderPlugin *plugin) G_GNUC_INTERNAL;
 
 G_END_DECLS;

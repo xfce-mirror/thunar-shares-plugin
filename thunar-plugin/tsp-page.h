@@ -36,7 +36,7 @@ typedef struct _TspPage      TspPage;
 #define TSP_PAGE_GET_CLASS(obj)         (G_TYPE_INSTANCE_GET_CLASS ((obj), TSP_TYPE_PAGE, TspPageClass))
 
 /* these two functions are implemented automatically by the THUNARX_DEFINE_TYPE macro */
-GType            tsp_page_get_type      (void) G_GNUC_CONST G_GNUC_INTERNAL;
+GType            tsp_page_get_type      (void) G_GNUC_INTERNAL;
 void             tsp_page_register_type (ThunarxProviderPlugin *plugin) G_GNUC_INTERNAL;
 
 GtkWidget       *tsp_page_new           (ThunarxFileInfo       *file) G_GNUC_INTERNAL G_GNUC_MALLOC;
