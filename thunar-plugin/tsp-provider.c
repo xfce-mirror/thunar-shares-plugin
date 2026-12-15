@@ -183,7 +183,7 @@ tsp_provider_get_menu (ThunarxMenuProvider *menu_provider,
     return NULL;
   }
 
-  item = thunarx_menu_item_new ("TspProvider::share",
+  item = thunarx_menu_item_new ("TspProvider_share",
                             _("Folder _Sharing"),
                             _("Share this folder"),
                             "folder-publicshare");
