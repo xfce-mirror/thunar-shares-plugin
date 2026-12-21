@@ -157,7 +157,7 @@ msgstr "Šī mape jums nepieder."
 msgid ""
 "You may need to install Samba, check your user permissions (usershares group) and re-login.\n"
 "<b>More info:</b> <u>https://docs.xfce.org/xfce/thunar/thunar-shares-plugin</u>"
-msgstr "Iespējams, jāinstalē Samba, jāpārbauda jūsu lietotāja atļaujas (grupa usershares) un jāpiesakās vēlreiz.\n<b>Plašāka informācija:</b> <u>https://docs.xfce.org/xfce/thunar/thunar-shares-plugin</u>"
+msgstr "Iespējams, jāinstalē Samba, jāpārbauda jūsu lietotāja atļaujas (grupa usershares) un jāpierakstās vēlreiz.\n<b>Plašāka informācija:</b> <u>https://docs.xfce.org/xfce/thunar/thunar-shares-plugin</u>"
 
 #: thunar-plugin/tsp-provider.c:169
 msgid "Folder _Sharing"
